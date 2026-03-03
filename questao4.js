@@ -12,7 +12,7 @@ btn.addEventListener("click", function(){
         time: expiracao,
     }
 
-    valores.push(val);
+    valores.push(valoresJson);
 
     localStorage.setItem("valor", JSON.stringify(valoresJson));
 
@@ -25,3 +25,4 @@ if(Date.now() > valores.time){
 else{
     console.log("Ainda tem tempo")
 }
+
